@@ -6,7 +6,7 @@ Ich schaffte es nicht, das zum laufen zu bringen.
 
 Die aktuelle Version von Hand runterladen sollte aber funktionieren.
 
-Das Spiel läuft auf jeden Fall.
+Das Spiel selber läuft auch ohne das.
 
 Bei weiteren Probleme unter Windows, benutzt einfach die galaxis.exe.
 
