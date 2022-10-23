@@ -20,6 +20,8 @@ Da ist auch Beschrieben, welche Einstellungen in der config.ini gemacht werden k
 
 zBsp die Sprache oder den standard Start ändern.
 
+Ich bin über jegliche Rückmeldung froh. Bitte melden, wenn ihr ein Problem oder auch Anregung habt.
+
 **Installationsanleitung**
 
 **English**
