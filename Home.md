@@ -12,7 +12,7 @@ Bei weiteren Probleme unter Windows, benutzt einfach die galaxis.exe.
 
 Unter Win10 und 11 (beide 64bit) konnte ich keine Probleme feststellen.
 
-Der Updater ist bei den "exe Versionen" in einer Batch Datei (updater.bat).
+Der Updater ist bei den "exe Versionen" in einer Batch Datei (updater.bat). Diese habe ich bis Win7 runter getestet.
 
 Es lohnt sich allemal, einen Blick in die Anleitung.txt zuwerfen.
 
@@ -86,6 +86,4 @@ Das Terminal ist nur für das online Game notwendig, damit der Chat angezeigt wi
 
 Die Sprache kann in der config.ini eingestellt werden (language = de).
 
-Die config.ini Datei und das Verzeichnis data sind immer notwendig. 
-
-Diese habe ich bis Win7 runter getestet.
+Die config.ini Datei und das Verzeichnis data sind immer notwendig.
