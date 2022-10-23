@@ -20,8 +20,7 @@ Da ist auch Beschrieben, welche Einstellungen in der config.ini gemacht werden k
 
 zBsp die Sprache ändern.
 
-
-**### Installationsanleitung**
+**Installationsanleitung**
 
 **English**
 
