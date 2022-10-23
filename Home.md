@@ -18,7 +18,7 @@ Es lohnt sich allemal, einen Blick in die Anleitung.txt zuwerfen.
 
 Da ist auch Beschrieben, welche Einstellungen in der config.ini gemacht werden können.
 
-zBsp die Sprache ändern.
+zBsp die Sprache oder den standard Start ändern.
 
 **Installationsanleitung**
 
