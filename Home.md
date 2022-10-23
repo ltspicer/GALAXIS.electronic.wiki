@@ -14,6 +14,12 @@ Unter Win10 und 11 (beide 64bit) konnte ich keine Probleme feststellen.
 
 Der Updater ist bei den "exe Versionen" in einer Batch Datei (updater.bat).
 
+Es lohnt sich allemal, einen Blick in die Anleitung.txt zuwerfen.
+
+Da ist auch Beschrieben, welche Einstellungen in der config.ini gemacht werden können.
+
+zBsp die Sprache ändern.
+
 
 **### Installationsanleitung**
 
